@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="marks.html">Enter Marks</a>
+    <a href="result.html">Results</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+    <h1>Student Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h2 id="totalStudents">0</h2>
+            <p>Total Students</p>
+        </div>
+
+        <div class="card">
+            <h2 id="passStudents">0</h2>
+            <p>Passed Students</p>
+        </div>
+
+        <div class="card">
+            <h2 id="failStudents">0</h2>
+            <p>Failed Students</p>
+        </div>
+    </div>
+
+    <h2>Welcome!</h2>
+    <p>Manage student marks and analyze academic performance.</p>
+
+    <a href="marks.html">
+        <button>Enter Student Marks</button>
+    </a>
+
+    <a href="result.html">
+        <button>View Results</button>
+    </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
