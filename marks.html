@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Marks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="marks.html">Enter Marks</a>
+    <a href="result.html">Results</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+    <h1>Enter Student Marks</h1>
+
+    <form id="marksForm">
+
+        <input type="text" id="name"
+               placeholder="Student Name" required>
+
+        <input type="number" id="m1"
+               placeholder="Subject 1 Marks" min="0" max="100" required>
+
+        <input type="number" id="m2"
+               placeholder="Subject 2 Marks" min="0" max="100" required>
+
+        <input type="number" id="m3"
+               placeholder="Subject 3 Marks" min="0" max="100" required>
+
+        <input type="number" id="m4"
+               placeholder="Subject 4 Marks" min="0" max="100" required>
+
+        <input type="number" id="m5"
+               placeholder="Subject 5 Marks" min="0" max="100" required>
+
+        <button type="submit">Analyze Marks</button>
+
+    </form>
+
+    <div class="result" id="result">
+        Enter marks to see the result.
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
